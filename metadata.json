@@ -1,0 +1,6 @@
+{
+  "name": "Triquel Universe Codex",
+  "description": "Comprehensive compendium and interactive guide to the magic system, technological advancements, laws, and global impacts of the Triquel Homebrew Universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
